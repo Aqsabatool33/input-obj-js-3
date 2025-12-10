@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Todo List</title>
+
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background: #204e49;
+            text-align: center;
+            margin: 0;
+            padding: 0;
+        }
+
+        h1 {
+            margin-top: 20px;
+            color: white;
+            font-family: serif;
+        }
+
+        .input-box {
+            margin-top: 30px;
+        }
+
+        input {
+            padding: 10px;
+            width: 180px;
+            margin: 8px;
+            border: 1px solid #aaa;
+            border-radius: 4px;
+            font-size: 16px;
+        }
+
+        .addBtn {
+            padding: 10px 20px;
+            background: #809795;
+            color: white;
+            border: none;
+            cursor: pointer;
+            border-radius: 4px;
+            font-size: 16px;
+        }
+
+        .addBtn:hover {
+            background: #0056b3;
+        }
+
+        .list-area {
+            margin-top: 30px;
+            width: 60%;
+            margin-left: auto;
+            margin-right: auto;
+        }
+
+        .list {
+            background: white;
+            padding: 15px;
+            margin-top: 12px;
+            border-radius: 6px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            border: 1px solid #ddd;
+        }
+
+        .list p {
+            margin: 0;
+            font-size: 18px;
+        }
+
+        .list button {
+            padding: 8px 14px;
+            border: none;
+            cursor: pointer;
+            margin-left: 5px;
+            border-radius: 4px;
+        }
+
+        .delBtn {
+            background: red;
+            color: white;
+        }
+
+        .editBtn {
+            background: orange;
+            color: white;
+        }
+    </style>
+
+</head>
+<body>
+
+    <h1>Todo List App</h1>
+
+    <div class="input-box">
+        <input type="text" id="fname" placeholder="Enter your fname">
+        <input type="text" id="lname" placeholder="Enter your lname">
+        <button onclick="add()" class="addBtn">Add</button>
+    </div>
+
+    <div id="data" class="list-area"></div>
+
+    <script src="script.js"></script>
+</body>
+</html>
+
